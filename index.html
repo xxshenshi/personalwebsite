@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wang Hao · 数智融合专家</title>
+  <meta name="description" content="Wang Hao — 数智融合专家。聚焦 BIM/GIS/IoT/CIM 三维可视化与智慧工程软件开发。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== 导航栏 ===== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">Wang Hao</a>
+    <ul class="nav-links">
+      <li><a href="#about">关于我</a></li>
+      <li><a href="#business">业务栈</a></li>
+      <li><a href="#skills">技术栈</a></li>
+      <li><a href="#contact">联系我</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO SLIDESHOW ===== -->
+<section id="hero">
+  <div class="slides-wrapper">
+    <div class="slides-track" id="slidesTrack">
+
+      <!-- 0: Identity -->
+      <div class="slide is-active" data-slide="0">
+        <canvas class="slide-canvas" id="c0"></canvas>
+        <div class="slide-content">
+          <div class="slide-eyebrow"></div>
+          <h1 class="slide-heading">Wang Hao</h1>
+          <p class="slide-sub">数智融合 · 三维可视化 · 智慧工程</p>
+        </div>
+      </div>
+
+      <!-- 1: 三维可视化 -->
+      <div class="slide" data-slide="1">
+        <canvas class="slide-canvas" id="c1"></canvas>
+        <div class="slide-content">
+          <div class="slide-eyebrow">三维可视化</div>
+          <h2 class="slide-heading">BIM · GIS · CIM</h2>
+          <p class="slide-sub">倾斜摄影 · 数字孪生 · 空间分析</p>
+        </div>
+      </div>
+
+      <!-- 2: 数字孪生 -->
+      <div class="slide" data-slide="2">
+        <canvas class="slide-canvas" id="c2"></canvas>
+        <div class="slide-content">
+          <div class="slide-eyebrow">数字孪生</div>
+          <h2 class="slide-heading">虚实融合<br/>实时同步</h2>
+          <p class="slide-sub">IoT · 传感器 · 实景建模</p>
+        </div>
+      </div>
+
+      <!-- 3: 智慧工程 -->
+      <div class="slide" data-slide="3">
+        <canvas class="slide-canvas" id="c3"></canvas>
+        <div class="slide-content">
+          <div class="slide-eyebrow">智慧工程</div>
+          <h2 class="slide-heading">港口 · 航道<br/>工地 · 码头</h2>
+          <p class="slide-sub">从数字建模到智慧运维</p>
+        </div>
+      </div>
+
+      <!-- 4: 软件开发 -->
+      <div class="slide" data-slide="4">
+        <canvas class="slide-canvas" id="c4"></canvas>
+        <div class="slide-content">
+          <div class="slide-eyebrow">软件开发</div>
+          <h2 class="slide-heading">Web · 大屏<br/>虚拟仿真</h2>
+          <p class="slide-sub">JS · Python · Vue · Cesium · Docker</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <button class="slide-arrow slide-prev" aria-label="上一张">&#8249;</button>
+  <button class="slide-arrow slide-next" aria-label="下一张">&#8250;</button>
+
+  <div class="slide-dots" id="slideDots">
+    <button class="dot-btn active" data-to="0"></button>
+    <button class="dot-btn" data-to="1"></button>
+    <button class="dot-btn" data-to="2"></button>
+    <button class="dot-btn" data-to="3"></button>
+    <button class="dot-btn" data-to="4"></button>
+  </div>
+
+  <div class="slide-progress" id="slideProgress"></div>
+  <div class="hero-scroll-hint"><span></span></div>
+</section>
+
+<!-- ===== 关于我 ===== -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">About</span>
+      <h2 class="section-title">关于我</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          专注于<strong>建筑工程数字化</strong>与<strong>智慧城市</strong>领域，融合 BIM、GIS、IoT、CIM 等核心技术，
+          为基础设施、港口、航道、工地等场景提供全栈数字孪生解决方案。
+        </p>
+        <p>
+          拥有从三维建模、倾斜摄影到 Web 大屏、虚拟仿真的完整技术链，
+          能够独立完成从方案设计、系统架构到交付落地的全周期工作。
+        </p>
+        <div class="about-tags">
+          <span class="tag">数字孪生</span>
+          <span class="tag">BIM + GIS</span>
+          <span class="tag">CIM 平台</span>
+          <span class="tag">智慧工地</span>
+          <span class="tag">Web 大屏</span>
+          <span class="tag">虚拟仿真</span>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="stat-icon">&#9670;</div>
+          <div class="stat-num" data-target="10">0</div>
+          <div class="stat-label">年+ 行业经验</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">&#9670;</div>
+          <div class="stat-num" data-target="30">0</div>
+          <div class="stat-label">+ 落地项目</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">&#9670;</div>
+          <div class="stat-num" data-target="5">0</div>
+          <div class="stat-label">大业务方向</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">&#9670;</div>
+          <div class="stat-num" data-target="20">0</div>
+          <div class="stat-label">+ 技术工具</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 业务领域 ===== -->
+<section id="business" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Business</span>
+      <h2 class="section-title">业务领域</h2>
+      <p class="section-desc">聚焦工程建设与港口航道核心场景，提供端到端数字孪生与智慧化解决方案</p>
+    </div>
+    <div class="business-grid">
+
+      <!-- 1 -->
+      <div class="biz-card reveal" data-index="1">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="28" width="8" height="14" rx="1" fill="#00d4ff" opacity=".8"/><rect x="18" y="20" width="8" height="22" rx="1" fill="#00d4ff"/><rect x="30" y="10" width="8" height="32" rx="1" fill="#00d4ff" opacity=".6"/><path d="M4 44h40" stroke="#00d4ff" stroke-width="2"/><circle cx="10" cy="25" r="3" fill="#7b2fff"/><circle cx="22" cy="17" r="3" fill="#7b2fff"/><circle cx="34" cy="7" r="3" fill="#7b2fff"/><path d="M10 25 L22 17 L34 7" stroke="#7b2fff" stroke-width="1.5" stroke-dasharray="3 2"/></svg>
+          </div>
+          <span class="biz-num">01</span>
+          <h3>数智项目管理<br />& 智慧工地</h3>
+          <p>融合 BIM + IoT + AI，打造工地全要素感知与管控平台，实现进度、质量、安全、人员、设备的实时数字化监管。</p>
+          <ul class="biz-features">
+            <li>BIM 进度可视化管控</li>
+            <li>IoT 传感器实时监测</li>
+            <li>AI 安全行为识别</li>
+            <li>工地大屏驾驶舱</li>
+          </ul>
+          <div class="biz-tech">
+            <span>BIM</span><span>IoT</span><span>Revit</span><span>Cesium</span><span>广联达</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="biz-card reveal" data-index="2">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M4 32 Q12 18 24 22 Q36 26 44 14" stroke="#00d4ff" stroke-width="2" fill="none"/><path d="M4 38 Q24 28 44 34" stroke="#00d4ff" stroke-width="1.5" fill="none" opacity=".5"/><ellipse cx="24" cy="30" rx="16" ry="6" fill="#00d4ff" opacity=".1" stroke="#00d4ff" stroke-width="1"/><circle cx="24" cy="24" r="4" fill="#7b2fff"/><path d="M12 40 Q16 32 24 30 Q32 28 36 40" fill="#00d4ff" opacity=".2"/></svg>
+          </div>
+          <span class="biz-num">02</span>
+          <h3>人工岛<br />& 生态堤岸</h3>
+          <p>利用 CIM + GIS + 倾斜摄影技术，对人工岛填海工程及生态护岸进行全生命周期三维数字孪生建设与监测。</p>
+          <ul class="biz-features">
+            <li>填海施工进度三维呈现</li>
+            <li>倾斜摄影实景建模</li>
+            <li>生态堤岸仿真模拟</li>
+            <li>GIS 空间分析</li>
+          </ul>
+          <div class="biz-tech">
+            <span>GIS</span><span>CIM</span><span>ArcGIS</span><span>Civil3D</span><span>飞时达</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="biz-card reveal" data-index="3">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="28" width="32" height="12" rx="2" fill="#00d4ff" opacity=".15" stroke="#00d4ff" stroke-width="1.5"/><rect x="12" y="20" width="6" height="10" rx="1" fill="#00d4ff" opacity=".7"/><rect x="22" y="16" width="6" height="14" rx="1" fill="#00d4ff"/><rect x="32" y="22" width="6" height="8" rx="1" fill="#00d4ff" opacity=".6"/><path d="M4 40h40" stroke="#00d4ff" stroke-width="1.5"/><path d="M4 36 Q8 32 12 32" stroke="#7b2fff" stroke-width="2"/><path d="M36 32 Q40 34 44 36" stroke="#7b2fff" stroke-width="2"/><circle cx="24" cy="12" r="3" fill="#7b2fff"/><path d="M24 15v5" stroke="#7b2fff" stroke-width="1.5"/></svg>
+          </div>
+          <span class="biz-num">03</span>
+          <h3>集装箱码头<br />数字孪生</h3>
+          <p>构建港口集装箱码头全要素数字孪生平台，集成 AGV 调度、岸桥/龙门吊运行、船舶靠泊等关键业务的实时三维仿真。</p>
+          <ul class="biz-features">
+            <li>码头全要素 1:1 建模</li>
+            <li>设备运行实时同步</li>
+            <li>作业流程仿真演练</li>
+            <li>港口运营大屏</li>
+          </ul>
+          <div class="biz-tech">
+            <span>Unreal Engine</span><span>Cesium</span><span>IoT</span><span>3DMax</span><span>Vue</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="biz-card reveal" data-index="4">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M4 34 Q12 26 20 28 Q28 30 36 22 Q40 18 44 20" stroke="#00d4ff" stroke-width="2" fill="none"/><path d="M4 38 Q12 34 20 36 Q28 38 36 32 Q40 29 44 30" stroke="#00d4ff" stroke-width="1" fill="none" opacity=".4"/><rect x="14" y="30" width="4" height="8" rx="1" fill="#7b2fff" opacity=".8"/><rect x="30" y="24" width="4" height="8" rx="1" fill="#7b2fff" opacity=".8"/><circle cx="8" cy="34" r="2" fill="#00d4ff"/><circle cx="24" cy="29" r="2" fill="#00d4ff"/><circle cx="40" cy="21" r="2" fill="#00d4ff"/></svg>
+          </div>
+          <span class="biz-num">04</span>
+          <h3>智慧航道<br />& 智慧工地</h3>
+          <p>基于 GIS + BIM + IoT 的航道数字化管理平台，覆盖航道测量、疏浚监控、通航保障与工程施工智慧化管理。</p>
+          <ul class="biz-features">
+            <li>航道三维实景建模</li>
+            <li>疏浚施工实时监控</li>
+            <li>通航态势感知</li>
+            <li>施工安全预警</li>
+          </ul>
+          <div class="biz-tech">
+            <span>GIS</span><span>BIM</span><span>Global Mapper</span><span>纬地</span><span>同豪</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="biz-card reveal" data-index="5">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="18" width="28" height="22" rx="2" fill="#00d4ff" opacity=".1" stroke="#00d4ff" stroke-width="1.5"/><rect x="16" y="24" width="6" height="6" rx="1" fill="#7b2fff" opacity=".8"/><rect x="26" y="24" width="6" height="6" rx="1" fill="#7b2fff" opacity=".5"/><path d="M10 28h28" stroke="#00d4ff" stroke-width="1" opacity=".5"/><path d="M20 18v-4a4 4 0 018 0v4" stroke="#00d4ff" stroke-width="1.5"/><circle cx="24" cy="10" r="2" fill="#00d4ff"/><path d="M14 40h20" stroke="#00d4ff" stroke-width="2" opacity=".6"/></svg>
+          </div>
+          <span class="biz-num">05</span>
+          <h3>智慧预制厂<br />/ 搅拌站</h3>
+          <p>面向预制构件工厂与混凝土搅拌站的智能化管理平台，实现生产调度、质量追溯、物料管控与配送可视化。</p>
+          <ul class="biz-features">
+            <li>生产线数字孪生</li>
+            <li>配方与质量追溯</li>
+            <li>物料库存智能管控</li>
+            <li>配送调度可视化</li>
+          </ul>
+          <div class="biz-tech">
+            <span>IoT</span><span>Web</span><span>Vue</span><span>Python</span><span>Docker</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 更多 -->
+      <div class="biz-card biz-card-more reveal" data-index="6">
+        <div class="biz-card-inner">
+          <div class="biz-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="24" cy="24" r="3" fill="#7b2fff"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="#00d4ff" stroke-width="2"/></svg>
+          </div>
+          <span class="biz-num">+</span>
+          <h3>更多业务场景<br />持续拓展中</h3>
+          <p>包括智慧园区、轨道交通数字孪生、市政管网管理、智慧水利、VR 虚拟仿真培训等更多方向。</p>
+          <ul class="biz-features">
+            <li>智慧园区 & 楼宇</li>
+            <li>轨道交通数字孪生</li>
+            <li>VR 虚拟仿真培训</li>
+            <li>智慧水利 & 管网</li>
+          </ul>
+          <div class="biz-tech">
+            <span>CityEngine</span><span>Twinmotion</span><span>Lumion</span><span>VR</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 技术栈 ===== -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Tech Stack</span>
+      <h2 class="section-title">技术栈</h2>
+    </div>
+    <div class="skills-wrapper">
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title">
+          <span class="skill-group-icon">&#11041;</span> 三维可视化
+        </h3>
+        <div class="skill-tags">
+          <span class="stag stag-a">BIM</span>
+          <span class="stag stag-a">GIS</span>
+          <span class="stag stag-a">CIM</span>
+          <span class="stag stag-a">IoT</span>
+          <span class="stag stag-a">数字孪生</span>
+          <span class="stag stag-b">Revit</span>
+          <span class="stag stag-b">Civil3D</span>
+          <span class="stag stag-b">3DMax</span>
+          <span class="stag stag-b">Sketchup</span>
+          <span class="stag stag-b">CityEngine</span>
+          <span class="stag stag-b">Lumion</span>
+          <span class="stag stag-b">Twinmotion</span>
+          <span class="stag stag-b">V-Ray</span>
+          <span class="stag stag-c">ArcGIS</span>
+          <span class="stag stag-c">Global Mapper</span>
+          <span class="stag stag-c">倾斜摄影</span>
+          <span class="stag stag-c">狄诺尼</span>
+          <span class="stag stag-d">广联达</span>
+          <span class="stag stag-d">飞时达</span>
+          <span class="stag stag-d">同豪</span>
+          <span class="stag stag-d">纬地</span>
+          <span class="stag stag-e">Autodesk</span>
+          <span class="stag stag-e">ESRI</span>
+          <span class="stag stag-e">Chaos</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title">
+          <span class="skill-group-icon">&#11041;</span> 软件开发
+        </h3>
+        <div class="skill-tags">
+          <span class="stag stag-a">Web 软件</span>
+          <span class="stag stag-a">大屏可视化</span>
+          <span class="stag stag-a">虚拟仿真</span>
+          <span class="stag stag-a">软硬件集成</span>
+          <span class="stag stag-b">JavaScript</span>
+          <span class="stag stag-b">Python</span>
+          <span class="stag stag-b">C++</span>
+          <span class="stag stag-b">Vue</span>
+          <span class="stag stag-c">Cesium</span>
+          <span class="stag stag-c">EarthVisLab</span>
+          <span class="stag stag-c">Unreal Engine</span>
+          <span class="stag stag-d">Docker</span>
+          <span class="stag stag-d">网络工程</span>
+          <span class="stag stag-e">述标展示</span>
+          <span class="stag stag-e">智慧运维</span>
+          <span class="stag stag-e">智能管理</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 ===== -->
+<section id="contact" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Contact</span>
+      <h2 class="section-title">联系我</h2>
+      <p class="section-desc">有项目合作意向或技术探讨，欢迎随时联系</p>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#00d4ff" stroke-width="1.5"/><path d="M2 7l10 7 10-7" stroke="#00d4ff" stroke-width="1.5"/></svg>
+        </div>
+        <div class="contact-label">邮箱</div>
+        <div class="contact-value">xxshenshi@gmail.com</div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#00d4ff" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" stroke="#00d4ff" stroke-width="1.5"/></svg>
+        </div>
+        <div class="contact-label">所在地</div>
+        <div class="contact-value">中国</div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="#00d4ff" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="contact-label">GitHub</div>
+        <div class="contact-value">即将上线</div>
+      </div>
+    </div>
+    <div class="contact-cta reveal">
+      <a href="mailto:xxshenshi@gmail.com" class="btn btn-primary btn-lg">发送邮件</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Wang Hao</span>
+      <span class="footer-copy">数智 = 数据/数字 + 智能/智慧</span>
+      <span class="footer-year">© 2025 Wang Hao</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
